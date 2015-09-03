@@ -41,6 +41,12 @@ The input can't be configured at the moment but the following buttons are mapped
 | DPad-Down   | Arrow-Down-Key  |
 | DPad-Left   | Arrow-Left-Key  |
 | DPad-Right  | Arrow-Right-Key |
+| Left Trigger | Q |
+| Right Trigger | W |
+| Left-Thumbstick-Up | U |
+| Left-Thumbstick-Down | J |
+| Left-Thumbstick-Left | H |
+| Left-Thumbstick-Right | K |
 
 No other buttons or analog controls are currently mapped!
 There is no force feedback indicator either.
