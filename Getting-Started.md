@@ -27,7 +27,7 @@
 
 For **Debian** most build dependencies can be installed by running:
 
-    apt-get build-deps qemu
+    apt-get build-dep qemu
     apt-get install libglew-dev libtxc-dxtn-s2tc0
 
 #### Building:
