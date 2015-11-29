@@ -48,7 +48,7 @@ Here are some hashes. Check them to avoid common problems:
     MD5 (3944_1M.bin) = e8b39b98cf775496c1c76e4f7756e6ed
     MD5 (3944_256k.bin) = 542c62cb976a4993c8c5027dff9638ce
 
-Note: Just like a real xbox, a retail bios will not boot unsigned software. People have reported success with the '4627' modified bios.
+Note: Just like a real xbox, a retail bios will not boot unsigned software. People have reported success with the '4627' modified bios instead of 3944.
 
 If your mcpx dump has an MD5 of 196a5f59a13382c185636e691d6c323d you dumped it badly and it's a couple bytes off. It should start with 0x33 0xC0 and end with 0x02 0xEE.
 
