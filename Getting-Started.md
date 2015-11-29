@@ -31,7 +31,7 @@ For **Debian** most build dependencies can be installed by running:
     apt-get install libglew-dev libtxc-dxtn-s2tc0
 
 #### Building:
-    ./configure --python=python2 --enable-opengl --disable-vnc --disable-user --enable-kvm --disable-xen --audio-drv-list=alsa --target-list=xbox-softmmu --extra-cflags="-march=native" --enable-debug 
+    ./configure --python=python2 --enable-opengl --disable-vnc --disable-user --enable-kvm --disable-xen --audio-drv-list=alsa --target-list=xbox-softmmu --extra-cflags="-march=native" --disable-werror --enable-debug 
     make
 
 ## Run XQEMU
