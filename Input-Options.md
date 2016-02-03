@@ -37,8 +37,8 @@ The input can't be configured at the moment but the following buttons are mapped
 | Y           | E               |
 | White       | X               |
 | Black       | C               |
-| Start       | Backspace       |
-| Back        | Return          |
+| Start       | Return          |
+| Back        | Backspace       |
 | DPad-Up     | Arrow-Up-Key    |
 | DPad-Down   | Arrow-Down-Key  |
 | DPad-Left   | Arrow-Left-Key  |
