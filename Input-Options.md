@@ -1,9 +1,6 @@
 # About XID and QEMU USB
 
-The Xbox uses so called Xbox Input Devices (XID).
-The hardware side is USB with a different plug while the software side is USB without HID-descriptors.
-Technicly a XID is a USB-hub for the Memory-Units and the XBL Communicator.
-The XID gamepad USB device is internally connected to that hub.
+The Xbox uses so called [Xbox Input Devices (XID)](http://xboxdevwiki.net/Xbox_Input_Devices).
 
 To connect a device to the virtual Xbox you must specify the driver for the emulated USB device and the port the device should connect to.
 You also need to specify `-usb` on the command line to add usb functionality.
